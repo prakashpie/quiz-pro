@@ -1,0 +1,9 @@
+1. Create a page to create quiz.
+
+{
+ id: 1.
+ title: 'some title',
+ description: 'some description',
+ questionType: 'multiple | single'
+ answer: object | or object off array
+}
